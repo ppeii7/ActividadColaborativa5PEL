@@ -1,4 +1,4 @@
-# Prerequisites
+# Prerequisites / dependency files
 *.d
 
 # Compiled Object files
@@ -11,21 +11,21 @@
 *.gch
 *.pch
 
-# Linker files
+# Linker & MSVC files
 *.ilk
+*.exp
+*.idb
 
 # Debugger Files
 *.pdb
+*.dwo
+*.dSYM/
 
 # Compiled Dynamic libraries
 *.so
+*.so.*
 *.dylib
 *.dll
-*.so.*
-
-# Fortran module files
-*.mod
-*.smod
 
 # Compiled Static libraries
 *.lai
@@ -39,30 +39,46 @@
 *.app
 
 # Build directories
-[Bb]uild/
-[Bb]uild-*/
+/[Bb]uild/
+/[Bb]uild-*/
+/out/
 cmake-build-*/
 
-# CMake generated files
+# CMake & Ninja generated files
 CMakeFiles/
 CMakeCache.txt
+CMakeUserPresets.json
 cmake_install.cmake
-Makefile
+CTestTestfile.cmake
+CPackConfig.cmake
+CPackSourceConfig.cmake
 install_manifest.txt
 compile_commands.json
+Makefile
+build.ninja
+.ninja_deps
+.ninja_log
 
-# Temporary files
+# Test output & tool caches
+/Testing/
+.cache/
+
+# CLion / JetBrains (see note below if sharing configs)
+.idea/
+*.iml
+
+# Temporary & editor files
 *.tmp
 *.log
 *.bak
 *.swp
+*.swo
+*~
 
-# vcpkg
+# Package managers
 vcpkg_installed/
 
-# debug information files
-*.dwo
-
-# test output & cache
-Testing/
-.cache/
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
